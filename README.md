@@ -1,4 +1,4 @@
-# dsh-quick-actions
+# dsh-antigravity-quick-actions
 
 Slash-menu quick actions for DeepSeek Harness: pick a recipe from the `/` menu
 and a ready-made prompt lands in the composer.
@@ -15,7 +15,7 @@ and a ready-made prompt lands in the composer.
 ## Install
 
 Via the DSH plugin manager (Settings → Plugins → Add plugin), pointing at this
-repository or at the published npm package `dsh-quick-actions`.
+repository or at the published npm package `dsh-antigravity-quick-actions`.
 
 Requires the DSH desktop/web app. The plugin injects
 `@deepseek-ai/dsh-client-ui-conversation` and registers an input-trigger source.

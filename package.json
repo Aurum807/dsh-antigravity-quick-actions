@@ -1,5 +1,5 @@
 {
-  "name": "dsh-quick-actions",
+  "name": "dsh-antigravity-quick-actions",
   "version": "1.0.0",
   "type": "module",
   "description": "Slash-menu quick actions: pick a recipe and drop a ready prompt into the composer.",
@@ -14,11 +14,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Aurum807/dsh-quick-actions.git"
+    "url": "git+https://github.com/Aurum807/dsh-antigravity-quick-actions.git"
   },
-  "homepage": "https://github.com/Aurum807/dsh-quick-actions#readme",
+  "homepage": "https://github.com/Aurum807/dsh-antigravity-quick-actions#readme",
   "bugs": {
-    "url": "https://github.com/Aurum807/dsh-quick-actions/issues"
+    "url": "https://github.com/Aurum807/dsh-antigravity-quick-actions/issues"
   },
   "exports": {
     ".": "./index.js",
