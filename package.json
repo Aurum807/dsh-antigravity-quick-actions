@@ -1,0 +1,49 @@
+{
+  "name": "dsh-quick-actions",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Slash-menu quick actions: pick a recipe and drop a ready prompt into the composer.",
+  "license": "MIT",
+  "author": "zj200",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "slash-menu",
+    "prompt-library"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aurum807/dsh-quick-actions.git"
+  },
+  "homepage": "https://github.com/Aurum807/dsh-quick-actions#readme",
+  "bugs": {
+    "url": "https://github.com/Aurum807/dsh-quick-actions/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

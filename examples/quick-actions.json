@@ -1,0 +1,20 @@
+{
+  "actions": [
+    {
+      "id": "weekly-report",
+      "name": "Weekly report",
+      "section": "Writing",
+      "description": "把本周的零散记录整理成周报",
+      "keywords": ["weekly", "zhoubao", "周报"],
+      "text": "请把下面的素材整理成一份周报：按「本周完成 / 进行中 / 风险与阻塞 / 下周计划」四段组织，每条带结果数字，不要空话。\n\n素材：\n\n"
+    },
+    {
+      "id": "read-error",
+      "name": "Read an error",
+      "section": "Coding",
+      "description": "从一段日志里找出真正的那条错误",
+      "keywords": ["log", "traceback", "报错"],
+      "text": "下面是一段日志。请忽略噪声，找出导致失败的第一条真实错误，解释它的含义，并给出下一步该怎么查。\n\n日志：\n\n```\n\n```"
+    }
+  ]
+}

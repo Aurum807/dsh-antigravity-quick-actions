@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quick actions",
+    "description": "Adds a set of ready-made instruction recipes to the composer's / menu: type /, pick one, and the whole prompt lands in the composer for you to append to. Ships 21 recipes across writing, coding, research, session, and documents. Create .dsh/quick-actions.json in the workspace to add, edit, or remove entries; a matching id overrides a built-in one. The plugin registers one menu candidate source in the browser only: it adds no model request and reads no file outside the workspace.",
+    "detail": "docs/DETAIL.md"
+  }
+}
