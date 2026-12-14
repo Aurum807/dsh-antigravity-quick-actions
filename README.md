@@ -20,6 +20,32 @@ repository or at the published npm package `dsh-antigravity-quick-actions`.
 Requires the DSH desktop/web app. The plugin injects
 `@deepseek-ai/dsh-client-ui-conversation` and registers an input-trigger source.
 
+Use **1.0.1 or later**: 1.0.0 registers its browser bundle under the wrong
+module id and makes the DSH web boot fail (see Troubleshooting).
+
+## Troubleshooting
+
+### The app fails to start after installing this plugin
+
+`1.0.0` registers its browser factory under `dsh-quick-actions` while the
+package is named `dsh-antigravity-quick-actions`. The client module loader keys
+every package's entry by its package name, so the package's boot row never
+satisfies; the loader re-executes the bundle from the row's fallback URL, the
+second execution trips the duplicate-factory guard, and the page boot dies:
+
+```
+client-modules: duplicate factory registration for "dsh-quick-actions" (bundle executed twice without invalidate?)
+client-modules: dsh-antigravity-quick-actions import failed
+```
+
+DSH then reports the failure and can fall back to safe mode. Disable or remove
+the plugin to boot normally, then install `1.0.1` or later, which registers
+`id: 'dsh-antigravity-quick-actions'`.
+
+The rule for anyone editing `client.js`: the argument to
+`__ModuleLoader__.load({ id })` must equal `package.json`'s `name`, and the
+bundle must register exactly once. `npm test` enforces both.
+
 ## Use
 
 Type `/` in the composer. The first group is the quick actions. Type Chinese or

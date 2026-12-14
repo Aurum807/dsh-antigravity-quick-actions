@@ -12,7 +12,12 @@
  * so the menu never breaks on a bad edit.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-quick-actions',
+  // Must equal the package name: the client module loader keys every entry by
+  // its package name, and a factory registered under any other id leaves the
+  // package's row unsatisfied. The loader then re-executes the bundle through
+  // the row's fallback URL, the second execution trips the duplicate-factory
+  // guard, and the page boot fails. Keep this in step with package.json.
+  id: 'dsh-antigravity-quick-actions',
   factory() {
     'use strict'
 

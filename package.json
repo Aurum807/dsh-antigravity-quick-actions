@@ -1,6 +1,6 @@
 {
   "name": "dsh-antigravity-quick-actions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Slash-menu quick actions: pick a recipe and drop a ready prompt into the composer.",
   "license": "MIT",
@@ -32,8 +32,13 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
+    "examples",
     "icon.svg"
   ],
+  "scripts": {
+    "test": "node --check client.js && node scripts/smoke-loader.mjs",
+    "prepublishOnly": "npm test"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
